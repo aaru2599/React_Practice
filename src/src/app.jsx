@@ -4,6 +4,7 @@ import { SplashScreen } from "@capacitor/splash-screen";
 import Todo from "./Components/Todo";
 import DebouncingApiCall from "./Components/Debouncing/DebouncApiCall";
 import { Counter } from "./Components/Counters/Counter";
+import GuessTheNumber from "./Components/RandomeNumberGame/GuessTheNumber";
 
 function App() {
 
@@ -18,8 +19,9 @@ function App() {
     Hello this is the new app
    </h1>
    {/* <div><Todo/></div> */}
-   <DebouncingApiCall/>
+   {/* <DebouncingApiCall/> */}
    {/* <Counter/>  */}
+  <GuessTheNumber/>
   </div>
   );
 }
