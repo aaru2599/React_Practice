@@ -11,6 +11,7 @@ import { AdvTodo } from "./Components/AdvTodo";
 import Modal from "./Components/Modal";
 import AutoComplete from "./Components/AutoComplete/AutoComplete";
 import Pagination from "./Components/Pagination/Pagination";
+import OTPComponent from "./Components/OTPComponent/OTPComponent";
 
 function App() {
   return (
@@ -24,7 +25,7 @@ function App() {
       {/* <CommentApp/> */}
       {/* <AdvTodo /> */}
     {/* <div style={{display:"flex" , alignContent:"center", alignItems:"flex-start", width:"auto"}}>  <AutoComplete/></div> */}
-    <Pagination/>
+    <OTPComponent/>
     </div>
   );
 }
