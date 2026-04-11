@@ -22,7 +22,7 @@ if(num<targetNum){
     setMessage('Too low! Try again')
 }
 else if(num>targetNum){
-    setMessage('Too High! Try again')
+    setMessage('Too high! Try again')
 }
 else{
 setMessage(`Congratulations you guess the number in ${attempts}.`)

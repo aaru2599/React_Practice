@@ -16,9 +16,9 @@ const DebouncingApiCall = () => {
   }, []);
   useEffect(()=>{
 
-    const result=data.filter((user)=>user.firstName.toLowerCase().includes(query.toLowerCase()))
+    const result=data.filter((user)=>user.firstName.toLowerCase().includes(debounceSearch.toLowerCase()))
     setFilteredData(result)
-  },[query,data])
+  },[debounceSearch,data])
 
   
   const apiCall = async (searchQuery) => {
@@ -37,7 +37,7 @@ const DebouncingApiCall = () => {
   };
 
   if (loader) {
-    // return <div>Loading...</div>;
+    return <div>Loading...</div>;
   }
   console.log("@AM filtered Data",filteredData);
   
